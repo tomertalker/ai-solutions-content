@@ -1,12 +1,12 @@
 {
- "utc": "2026-12-09T08:39:41Z",
+ "utc": "2026-12-09T08:46:54Z",
  "days_left": {
   "facebook": 6,
-  "instagram": 6,
-  "youtube_he": 6,
-  "youtube_en": 6
+  "instagram": 8,
+  "youtube_he": 8,
+  "youtube_en": 8
  },
- "last_publish_utc": null,
+ "last_publish_utc": "2026-12-09T08:41:18Z",
  "paused": false,
  "source": "ventures/asi_video/heartbeat.py (hourly)"
 }
