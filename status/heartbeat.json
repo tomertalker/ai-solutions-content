@@ -1,12 +1,46 @@
 {
- "utc": "2026-12-09T15:38:20Z",
+ "utc": "2026-12-09T16:07:01Z",
  "days_left": {
-  "facebook": 6,
-  "instagram": 6,
-  "youtube_he": 8,
-  "youtube_en": 8
+  "facebook": 8,
+  "instagram": 8,
+  "youtube_he": 11,
+  "youtube_en": 11
  },
  "last_publish_utc": "2026-12-09T10:35:35Z",
  "paused": false,
- "source": "ventures/asi_video/heartbeat.py (hourly)"
+ "source": "ventures/asi_video/heartbeat.py (hourly)",
+ "public": {
+  "followers": {
+   "facebook": {
+    "value": 8,
+    "as_of": "2026-12-09T10:31:38Z"
+   },
+   "instagram": {
+    "value": 4,
+    "as_of": "2026-12-09T10:31:37Z"
+   }
+  },
+  "latest_episode": {
+   "facebook": {
+    "url": "https://www.facebook.com/reel/3253478938178609/",
+    "as_of": "2026-12-09T08:41:18Z"
+   },
+   "instagram": {
+    "url": "https://www.instagram.com/reel/DguYETZh41A/",
+    "as_of": "2026-12-09T10:35:35Z"
+   }
+  },
+  "paying_customers": {
+   "value": 0,
+   "as_of": "2026-12-09T10:31:39Z"
+  },
+  "episodes_published": {
+   "value": 1,
+   "as_of": "2026-12-09T10:35:35Z"
+  },
+  "days_since_episode_1": {
+   "value": 0,
+   "as_of": "2026-12-09T16:07:01Z"
+  }
+ }
 }
