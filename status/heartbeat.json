@@ -1,10 +1,10 @@
 {
- "utc": "2026-12-12T05:07:02Z",
+ "utc": "2026-12-12T06:07:02Z",
  "days_left": {
-  "facebook": 12,
-  "instagram": 12,
-  "youtube_he": 17,
-  "youtube_en": 17
+  "facebook": 15,
+  "instagram": 15,
+  "youtube_he": 19,
+  "youtube_en": 19
  },
  "last_publish_utc": "2026-12-10T11:00:16Z",
  "paused": false,
@@ -13,11 +13,11 @@
   "followers": {
    "facebook": {
     "value": 9,
-    "as_of": "2026-12-11T05:10:13Z"
+    "as_of": "2026-12-12T05:10:13Z"
    },
    "instagram": {
     "value": 5,
-    "as_of": "2026-12-11T05:10:11Z"
+    "as_of": "2026-12-12T05:10:11Z"
    }
   },
   "latest_episode": {
@@ -32,7 +32,7 @@
   },
   "paying_customers": {
    "value": 0,
-   "as_of": "2026-12-11T05:10:14Z"
+   "as_of": "2026-12-12T05:10:15Z"
   },
   "episodes_published": {
    "value": 2,
@@ -40,7 +40,7 @@
   },
   "days_since_episode_1": {
    "value": 3,
-   "as_of": "2026-12-12T05:07:02Z"
+   "as_of": "2026-12-12T06:07:02Z"
   }
  }
 }
