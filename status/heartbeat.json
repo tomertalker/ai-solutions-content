@@ -1,8 +1,8 @@
 {
- "utc": "2026-12-14T22:07:02Z",
+ "utc": "2026-12-14T23:07:02Z",
  "days_left": {
-  "facebook": 12,
-  "instagram": 12,
+  "facebook": 3,
+  "instagram": 3,
   "youtube_he": 19,
   "youtube_en": 19
  },
@@ -40,7 +40,7 @@
   },
   "days_since_episode_1": {
    "value": 6,
-   "as_of": "2026-12-14T22:07:03Z"
+   "as_of": "2026-12-14T23:07:02Z"
   }
  }
 }
