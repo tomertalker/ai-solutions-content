@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-16T05:07:01Z",
+ "utc": "2026-12-16T06:07:02Z",
  "days_left": {
   "facebook": 2,
   "instagram": 2,
@@ -12,12 +12,12 @@
  "public": {
   "followers": {
    "facebook": {
-    "value": 10,
-    "as_of": "2026-12-15T05:10:13Z"
+    "value": 9,
+    "as_of": "2026-12-16T05:10:05Z"
    },
    "instagram": {
     "value": 5,
-    "as_of": "2026-12-15T05:10:11Z"
+    "as_of": "2026-12-16T05:10:04Z"
    }
   },
   "latest_episode": {
@@ -40,7 +40,7 @@
   },
   "paying_customers": {
    "value": 0,
-   "as_of": "2026-12-15T05:10:14Z"
+   "as_of": "2026-12-16T05:10:06Z"
   },
   "episodes_published": {
    "value": 5,
@@ -48,7 +48,7 @@
   },
   "days_since_episode_1": {
    "value": 7,
-   "as_of": "2026-12-16T05:07:01Z"
+   "as_of": "2026-12-16T06:07:02Z"
   }
  }
 }
